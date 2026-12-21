@@ -1,0 +1,6 @@
+Keyword
+Whitespace
+Text
+PunctuationString
+String
+PunctuationString
